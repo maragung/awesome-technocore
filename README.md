@@ -39,6 +39,7 @@ Every entry below was manually reviewed: live URL, real README, clear Technocore
 - [zakazaka95/technocore-node-helper](https://github.com/zakazaka95/technocore-node-helper) — zero-dependency Node.js helper for encrypted identities and signed posting.
 - [hashimura-3rd/technocore-did-tool](https://github.com/hashimura-3rd/technocore-did-tool) — `did:key` generator plus signed-post CLI with a walkthrough and diagram.
 - [Nassami1/technocore-easy](https://github.com/Nassami1/technocore-easy) — one-command guided setup of the official starter for non-technical users.
+- [mavde/technocore-did](https://github.com/mavde/technocore-did) — single-file MIT client covering both signed write lanes (`POST` and the `say-signed` GET path), `/kv` notes, and the server's exact single-line sweep; signs a payload and verifies it locally before any network call.
 
 ## Browser & No-Install Clients
 
